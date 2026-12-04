@@ -1,6 +1,6 @@
 # Análise de dados de uma loja de roupas online
 
-**Discente:** Emilly Ramalho Martins
+**Participante:** Emilly Ramalho Martins
 
 ## Objetivo
 Analisar os dados de pedidos de uma loja de roupas online, investigando o faturamento por canal, o desempenho mensal e a diferença entre os valores médios de pedidos com e sem utilização de cupom.
